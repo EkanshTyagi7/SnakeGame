@@ -1,27 +1,42 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Snake-Game</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
     <main>
-        <section>
-            <div class="infos">
-                <div class="info">
-                    <h3>High Score: <span id="high-score">0</span></h3>
-                </div>
-                <div class="info">
-                    <h3>Score: <span id="score">0</span></h3>
-                </div>
-                <div class="info">
-                    <h3>Time: <span id="time">00-00</span></h3>
-                </div>
-            </div>
-            <div class="board"></div>
-        </section>
+      <section>
+        <div class="infos">
+          <div class="info">
+            <h3>High Score: <span id="high-score">0</span></h3>
+          </div>
+          <div class="info">
+            <h3>Score: <span id="score">0</span></h3>
+          </div>
+          <div class="info">
+            <h3>Time: <span id="time">00:00</span></h3>
+          </div>
+        </div>
+        <div class="board"></div>
+      </section>
+      <div class="modal">
+        <div class="modal-content">
+          <div class="start-game">
+            <h2>Snake Game</h2>
+            <p>(Press Enter to Start the Game)</p>
+            <button class="btn btn-start">Start Game</button>
+          </div>
+          <div class="game-over">
+            <h2>Game Over</h2>
+            <!-- <p>Your Score: <span id="final-score">0</span></p> -->
+            <button class="btn btn-restart">Restart Game</button>
+          </div>
+        </div>
+      </div>
     </main>
-</body>
+  </body>
 </html>
